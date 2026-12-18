@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Fast disk usage analyzer: tree with bars, interactive HTML treemap, snapshots/compare and developer-junk cleanup"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/dirsize"
 publish = false
 
